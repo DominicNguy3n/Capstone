@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grant Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+    }
+
+    .sidebar {
+      width: 80px;
+      background-color: #46007a;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 1rem;
+    }
+
+    .sidebar .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .sidebar i {
+      color: #fff;
+      margin-bottom: 2rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .main-content {
+      margin-left: 80px;
+      padding: 2rem;
+    }
+
+    .clickable-box {
+      background-color: #bca2d8;
+      border-radius: 16px;
+      padding: 1rem;
+      color: #000;
+      margin-bottom: 2rem;
+      text-decoration: none;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .clickable-box:hover {
+      transform: scale(1.01);
+      background-color: #ad91cf;
+    }
+
+    .clickable-box table {
+      width: 100%;
+    }
+
+    .clickable-box th,
+    .clickable-box td {
+      padding: 0.5rem;
+      vertical-align: top;
+    }
+
+    .clickable-box th {
+      font-weight: bold;
+    }
+
+    .quick-links, .notifications {
+      background-color: #d3d3d3;
+      border-radius: 16px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .quick-links .btn {
+      background-color: #46007a;
+      color: white;
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 991px) {
+      .flex-lg-row {
+        flex-direction: column !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <img src="Duke.jpg" alt="Logo" class="icon mb-4" />
+    <a href="dashboard.html" class="text-white mb-4" title="Dashboard"><i class="bi bi-house"></i></a>
+    <a href="grant.html" class="text-white mb-4" title="Grant"><i class="bi bi-grid"></i></a>
+    <a href="messenger.html" class="text-white mb-4" title="Messenger"><i class="bi bi-messenger"></i></a>
+    <a href="project.html" class="text-white mb-4" title="Projects"><i class="bi bi-plus-circle"></i></a>
+    <a href="login.html" class="text-white mt-auto" title="Logout"><i class="bi bi-box-arrow-right"></i></a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="row">
+      <!-- Left Column -->
+      <div class="col-lg-9">
+
+        <!-- Grants Section -->
+        <h4>Grants</h4>
+        <a href="summary.html" class="clickable-box">
+          <table>
+            <thead>
+              <tr>
+                <th>Grant Name</th>
+                <th>Award Amount($)</th>
+                <th>Submission Date</th>
+                <th>Award Date</th>
+                <th>Category</th>
+                <th>Status</th>
+                <th>Lead Faculty</th>
+                <th>Associated Project</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>TestGrant</strong></td>
+                <td>1000</td>
+                <td>3/3/2025</td>
+                <td>3/6/2025</td>
+                <td>Federal</td>
+                <td style="color: purple;">Pending</td>
+                <td>TestFaculty</td>
+                <td>Test Grant Project</td>
+              </tr>
+            </tbody>
+          </table>
+        </a>
+
+        <!-- Funding Projects Section -->
+        <h4>Funding Projects</h4>
+        <a href="summary.html" class="clickable-box">
+          <table>
+            <thead>
+              <tr>
+                <th>Project Name</th>
+                <th>Project Description</th>
+                <th>Associated Organizational Project</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Test Grant Project</td>
+                <td>Test Project Description</td>
+                <td>Project v2</td>
+              </tr>
+            </tbody>
+          </table>
+        </a>
+
+        <!-- Projects Section -->
+        <h4>Projects</h4>
+        <a href="summary.html" class="clickable-box border border-primary">
+          <table>
+            <thead>
+              <tr>
+                <th>Project Name</th>
+                <th>Funding Project</th>
+                <th>Project Description</th>
+                <th>Project Start Date</th>
+                <th>Project Due Date</th>
+                <th>Project End Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Project v2</td>
+                <td><a href="#">Test Grant Project</a></td>
+                <td><strong>this is a project</strong></td>
+                <td><strong>1/1/2025</strong></td>
+                <td><strong>1/1/2026</strong></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>Test Business Project</td>
+                <td><strong>Test Grant Project</strong></td>
+                <td>Test Business Project Description</td>
+                <td>3/3/2025</td>
+                <td><strong>3/5/2025</strong></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </a>
+
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-3 mt-4 mt-lg-0">
+        <div class="quick-links">
+          <h5>Quick Links</h5>
+          <button class="btn">Create Project/Grant</button>
+          <button class="btn">Onboarding Process</button>
+        </div>
+        <div class="notifications">
+          <h5>Notifications</h5>
+          <p>You have 3 new notifications related to your projects and grants.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
